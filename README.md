@@ -1,5 +1,7 @@
 # Switch-Loaded Circular Antenna
 
+![Switch-Loaded Circular Antenna diagram](docs/images/example-flow.svg)
+
 **Reconfigurable RF systems**
 
 A switch-loaded circular antenna research project.
@@ -31,3 +33,5 @@ Uses only the Python standard library. Tests check example behaviour with synthe
 Actual switch count, loading network, bias circuit, geometry, switch models, operating bands, and measured results are unavailable.
 
 No experimental measurements, simulation plots, research achievements, or hardware performance claims are supplied. Individual contributions and collaborator credits require original records.
+
+See the [reproduction and evidence guide](docs/REPRODUCTION.md) and [validation record](docs/VALIDATION.md).
